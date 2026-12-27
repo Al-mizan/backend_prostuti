@@ -1,5 +1,8 @@
 # Prostuti — KMP Course Project Guide
 
+> [!NOTE]
+> This historical document originally belongs to the Android client repository and is kept here for archive context only. For the active mobile app docs and architecture, see **[Al-mizan/Prostuti](https://github.com/Al-mizan/Prostuti)**. For this standalone backend service, see the root [README.md](../README.md) and [docs/specs/backend_migration_and_client_sync.md](./specs/backend_migration_and_client_sync.md).
+
 ## 1. What this is (and isn't)
 
 This is a **university Android development course deliverable**: a Kotlin Multiplatform, Android-only build of the Prostuti exam-prep concept, with its backend embedded in the same project as a Ktor server module, and a role-based admin panel inside the Android app itself.

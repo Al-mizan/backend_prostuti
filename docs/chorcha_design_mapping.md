@@ -1,5 +1,8 @@
 # Chorcha.net to Prostuti KMP — UX & Design Mapping
 
+> [!NOTE]
+> This historical document originally belongs to the Android client repository and is kept here for archive context only. For the active mobile app docs and architecture, see **[Al-mizan/Prostuti](https://github.com/Al-mizan/Prostuti)**. For this standalone backend service, see the root [README.md](../README.md) and [docs/specs/backend_migration_and_client_sync.md](./specs/backend_migration_and_client_sync.md).
+
 This document specifies how **Chorcha** ([chorcha.net](https://chorcha.net/)) UI patterns and product flows are adapted into **Prostuti's Android Jetpack Compose** architecture while strictly adhering to [`docs/project_guide.md`](file:///home/almizan/Other%20Locations/workspace/Projects/hobby/prostuti/prostuti_app/backend/docs/project_guide.md) and [`docs/backend_design.md`](file:///home/almizan/Other%20Locations/workspace/Projects/hobby/prostuti/prostuti_app/backend/docs/backend_design.md).
 
 ---

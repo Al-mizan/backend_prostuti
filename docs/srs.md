@@ -1,5 +1,8 @@
 # Software Requirements Specification
 
+> [!NOTE]
+> This historical document originally belongs to the Android client repository and is kept here for archive context only. For the active mobile app docs and architecture, see **[Al-mizan/Prostuti](https://github.com/Al-mizan/Prostuti)**. For this standalone backend service, see the root [README.md](../README.md) and [docs/specs/backend_migration_and_client_sync.md](./specs/backend_migration_and_client_sync.md).
+
 **Project:** Prostuti — BCS Exam Preparation App (KMP Course Project)
 **Version:** 1.0
 **Date:** August 26, 2026
